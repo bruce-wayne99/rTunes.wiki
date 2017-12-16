@@ -1,0 +1,1 @@
+Hello, I wanted to get familiar with open-source. I found KWOC very interesting. I went through most of the repositories and found rTunes very interesting.
