@@ -5,6 +5,7 @@ Hello, I wanted to get familiar with open-source. I found KWOC very interesting.
 * Implemented rating system for rating albums, tracks.
 # Things I want to work on.
 [16-12-2017 to 16-12-2017] Implement dedicated search engine for albums, tracks, artists.
+
 [16-12-2017 to 16-12-2017] Fix image issue for displaying albums, artists.
 [16-12-2017 to 16-12-2017] Prevent search bar showing undefined on no entry in the search engine.
 [17-12-2017 to 17-12-2017] Making landing page more descriptive.
