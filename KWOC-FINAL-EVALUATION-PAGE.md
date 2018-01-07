@@ -10,8 +10,8 @@ Summer of Code being one of them.
 
 **Participant's Information**
 
-My name is Subramanyam Makam. 
-I’m currently studying in 2nd year of a 4 year program of Computer Science Engineering degree in International Institute of Information Technology, Hyderabad.
+* My name is Subramanyam Makam. 
+* I’m currently studying in 2nd year of a 4 year program of Computer Science Engineering degree in International Institute of Information Technology, Hyderabad.
 
 GitHub username: bruce-wayne99
 
@@ -41,14 +41,14 @@ The following are the issues and contributions made by me.
 a) Issues raised by me:
 
 1. Issue #32 referenced and closed.
-description: The issue was about fixing a bug showing results for 'undefined' when for null string in search engine. 
-link: https://github.com/jajodiaraghav/rTunes/issues/32
+* description: The issue was about fixing a bug showing results for 'undefined' when for null string in search engine. 
+* link: https://github.com/jajodiaraghav/rTunes/issues/32
 
 b) Pull Requests Submitted:
 
 1. Pull Request #13 merged and closed.
-description: Implementing searches for artists based on country names.
-link: https://github.com/jajodiaraghav/rTunes/pull/13
+* description: Implementing searches for artists based on country names.
+* link: https://github.com/jajodiaraghav/rTunes/pull/13
 
 2. Pull Request #17 closed.
 description: Implement ratings for bands,albums,artists.
@@ -85,4 +85,3 @@ want to get warmed up preparation for Google Summer of code’
 community.
 
 GitHub Link of Project Repository: https://github.com/jajodiaraghav/rTunes
-
