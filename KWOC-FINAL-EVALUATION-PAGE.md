@@ -13,9 +13,9 @@ Summer of Code being one of them.
 My name is Subramanyam Makam. 
 I’m currently studying in 2nd year of a 4 year program of Computer Science Engineering degree in International Institute of Information Technology, Hyderabad.
 
-GitHub username: abhisheknalla
+GitHub username: bruce-wayne99
 
-GitHub link: https://github.com/abhisheknalla
+GitHub link: https://github.com/bruce-wayne99
 
 
 **Project**
@@ -24,75 +24,51 @@ Choosing the project was a very challenging task for me as I was new
 to open source. I wanted the project be easy enough to get me
 going. Finally,
 after going through the all the projects I chose the ideal
-project that I could work on: PLAYING WITH ALGORITHMS. 
-I also chose to contribute to Smvdu-Algorithms.
+project that I could work on: rTUNES
 
 
 **About the Project**
+rTunes is a web application developed on Angular2 that uses API provided by last.fm. Find artists and display albums and tracks listings.
+It was mentored by Raghav Jajodia (jajodia.raghav@gmail.com)
 
-The project was to create a GitHub repository to store
-implementation of some of the famous Data Structures and
-Algorithms (mainly in C/C++/Java/Python) for everyone to learn and
-contribute.
-It was mentored by Prateek Chanda (prateekkol21@gmail.com)
+GitHub Username of Mentor: jajodiaraghav
 
-GitHub Username of Mentor: prateekiiest
-
-GitHub Account Link of Mentor: https://github.com/prateekiiest
+GitHub Account Link of Mentor: https://github.com/jajodiaraghav
 
 **My Contributions**
-
-I started contrbuting from the 7th of December. Some of my intitial commits(I believe around 300 lines of code)
-added were erased on the 12th of December because of which my commit history went to zero lines. So I immediately started working on more issues to pass my Mid Evaluations.
+The following are the issues and contributions made by me.
 
 a) Issues raised by me:
 
-1. Issue #118 Maths Algorithms.
-
-link: https://github.com/codeIIEST/Algorithms/issues/118
-
-2. Issues #116 and #117 for Dynamic Programming were lost.
-
-link: https://github.com/codeIIEST/Algorithms/issues/117
-
-3. Issues #236 for Greedy Algorithms.
-
-link: https://github.com/codeIIEST/Algorithms/issues/236
+1. Issue #32 referenced and closed.
+description: The issue was about fixing a bug showing results for 'undefined' when for null string in search engine. 
+link: https://github.com/jajodiaraghav/rTunes/issues/32
 
 b) Pull Requests Submitted:
 
-1. Pull Request #129 was merged in which I added 3 Maths algorithms(high priority).
+1. Pull Request #13 merged and closed.
+description: Implementing searches for artists based on country names.
+link: https://github.com/jajodiaraghav/rTunes/pull/13
 
-link: https://github.com/codeIIEST/Algorithms/pull/129
+2. Pull Request #17 closed.
+description: Implement ratings for bands,albums,artists.
+link: https://github.com/jajodiaraghav/rTunes/pull/17
 
-2. Pull Request #147 was merged in which I added 2 more Maths algorithms.
+3. Pull Request #18 merged and closed.
+description: Implement displaying ratings for bands,albums,artists based on play count of the music.
+link: https://github.com/jajodiaraghav/rTunes/pull/18
 
-link: https://github.com/codeIIEST/Algorithms/pull/147
+4. Pull Request #30 merged and closed.
+description: Replacing broken images of artists,bands etc with placeholder image.
+link: https://github.com/jajodiaraghav/rTunes/pull/30
 
-3. Pull Request #204 was merged in which I added 4 Dynamic Programming Algorithms.
+5. Pull Request #31
+description: Implementing dedicated search for albums,tracks and artists.
+link: https://github.com/jajodiaraghav/rTunes/pull/31
 
-link: https://github.com/codeIIEST/Algorithms/pull/204
-
-4. Pull Request #248 which was not merged in which I added 6 Greedy Algorithms.
-
-link: https://github.com/codeIIEST/Algorithms/pull/248
-
-5. Pull Request #239 which was also not merged because it did not pass required coding standards.
-
-link: https://github.com/codeIIEST/Algorithms/pull/239
-
-As Part Of KWoC, I also contrbuted code to Smvdu-Algos Project,
-
-a)Issues:
-1. Issue #132. Add Greedy Algorithms.
-
-link: https://github.com/khanchi97/Smvdu-Algos/issues/132
-
-b)Pull Requests:
-1. Pull Request #136. I added 6 Greedy Algorithms.
-
-link: https://github.com/khanchi97/Smvdu-Algos/pull/136
-
+6. Pull Request #33
+description: Fixed bug - showing results for 'undefined' for null entry in the search engine.
+link: https://github.com/jajodiaraghav/rTunes/pull/33
 
 **Summary**
 
@@ -108,5 +84,5 @@ want to get warmed up preparation for Google Summer of code’
 2018 and are eager to learn how to contribute to open source
 community.
 
-GitHub Link of Project Repository: https://github.com/codeIIEST/Algorithms
+GitHub Link of Project Repository: https://github.com/jajodiaraghav/rTunes
 
