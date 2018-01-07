@@ -10,9 +10,8 @@ Summer of Code being one of them.
 
 **Participant's Information**
 
-My name is Abhishek Nalla(would like to clarify that I by mistake registered in KWoC as Abhisehk Nalla). I’m currently studying in 2nd year of
-a 4 year program of Computer Science Engineering degree in 
-International Institute of Information Technology, Hyderabad.
+My name is Subramanyam Makam. 
+I’m currently studying in 2nd year of a 4 year program of Computer Science Engineering degree in International Institute of Information Technology, Hyderabad.
 
 GitHub username: abhisheknalla
 
