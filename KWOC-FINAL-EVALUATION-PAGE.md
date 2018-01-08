@@ -70,7 +70,7 @@ b) Pull Requests Submitted:
 After participating in KHARAGPUR WINTER of CODE I’ve learnt a lot
 about how open source projects work and how to contribute to such
 projects. The project I chose helped me in deepening my knowledge about
-programming languages like C, C++, Java, and Python.
+Angular2 framework.
 I always kept myself in contact with the mentor and listened to
 whatever he told me and tried my best to resolve any issue that he
 assigned me to. Finally, Thanks to the people at Kharagpur open source society for
